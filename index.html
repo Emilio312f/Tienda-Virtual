@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StyleStore - Tu Tienda de Ropa</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <h1>StyleStore</h1>
+            </div>
+            <div class="nav-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#productos">Productos</a>
+                <a href="#ofertas">Ofertas</a>
+                <a href="#contacto">Contacto</a>
+            </div>
+            <div class="cart-icon">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Descubre tu Estilo Único</h1>
+            <p>Polos, Jeans y Zapatillas de la mejor calidad</p>
+            <button class="cta-button">Ver Productos</button>
+        </div>
+    </section>
+
+    <!-- Categories -->
+    <section class="categories" id="productos">
+        <h2>Categorías</h2>
+        <div class="category-buttons">
+            <button class="category-btn active" data-category="todos">Todos</button>
+            <button class="category-btn" data-category="polos">Polos</button>
+            <button class="category-btn" data-category="jeans">Jeans</button>
+            <button class="category-btn" data-category="zapatillas">Zapatillas</button>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products">
+        <div class="products-grid" id="products-grid">
+            <!-- Los productos se cargarán dinámicamente con JavaScript -->
+        </div>
+    </section>
+
+    <!-- Ofertas Section -->
+    <section class="offers" id="ofertas">
+        <div class="offers-container">
+            <h2>🔥 Ofertas Especiales</h2>
+            <div class="offers-grid">
+                <div class="offer-card">
+                    <div class="offer-badge">-30%</div>
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Oferta Polo" class="offer-image">
+                    <div class="offer-content">
+                        <h3>Polo Clásico Azul</h3>
+                        <div class="price-container">
+                            <span class="old-price">$29.99</span>
+                            <span class="new-price">$20.99</span>
+                        </div>
+                        <p>¡Oferta limitada! Solo por tiempo limitado</p>
+                        <button class="offer-btn" onclick="agregarOfertaAlCarrito(1, 20.99)">Aprovechar Oferta</button>
+                    </div>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-badge">-25%</div>
+                    <img src="https://images.unsplash.com/photo-1542272604-787c3835535d?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Oferta Jeans" class="offer-image">
+                    <div class="offer-content">
+                        <h3>Jeans Slim Fit Azul</h3>
+                        <div class="price-container">
+                            <span class="old-price">$59.99</span>
+                            <span class="new-price">$44.99</span>
+                        </div>
+                        <p>¡Oferta especial en jeans! Edición limitada</p>
+                        <button class="offer-btn" onclick="agregarOfertaAlCarrito(5, 44.99)">Aprovechar Oferta</button>
+                    </div>
+                </div>
+                <div class="offer-card">
+                    <div class="offer-badge">-20%</div>
+                    <img src="https://images.unsplash.com/photo-1608231387042-66d1773070a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" alt="Oferta Zapatillas" class="offer-image">
+                    <div class="offer-content">
+                        <h3>Zapatillas Deportivas</h3>
+                        <div class="price-container">
+                            <span class="old-price">$89.99</span>
+                            <span class="new-price">$71.99</span>
+                        </div>
+                        <p>¡Oferta en zapatillas deportivas!</p>
+                        <button class="offer-btn" onclick="agregarOfertaAlCarrito(9, 71.99)">Aprovechar Oferta</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contacto">
+        <div class="contact-container">
+            <h2>📞 Contáctanos</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h3>Dirección</h3>
+                            <p>Av. Principal 123, Centro Comercial<br>Lima, Perú</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h3>Teléfono</h3>
+                            <p>+51 99999999<br>+1 234 567 891</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h3>Email</h3>
+                            <p>info@stylestore.com<br>ventas@stylestore.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h3>Horarios</h3>
+                            <p>Lunes - Viernes: 9:00 AM - 8:00 PM<br>Sábados: 10:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3>Envíanos un Mensaje</h3>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Tu email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" id="telefono" name="telefono" placeholder="Tu teléfono">
+                        </div>
+                        <div class="form-group">
+                            <select id="asunto" name="asunto" required>
+                                <option value="">Selecciona un asunto</option>
+                                <option value="consulta">Consulta general</option>
+                                <option value="producto">Información de producto</option>
+                                <option value="pedido">Estado de pedido</option>
+                                <option value="devolucion">Devolución o cambio</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="mensaje" name="mensaje" placeholder="Tu mensaje" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Enviar Mensaje</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cart-modal">
+        <div class="cart-content">
+            <div class="cart-header">
+                <h3>Carrito de Compras</h3>
+                <button class="close-cart">&times;</button>
+            </div>
+            <div class="cart-items" id="cart-items">
+                <!-- Los items del carrito se cargarán aquí -->
+            </div>
+            <div class="cart-total">
+                <h4>Total: $<span id="cart-total">0</span></h4>
+                <button class="checkout-btn">Finalizar Compra</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer" id="contacto">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>StyleStore</h3>
+                <p>Tu tienda de confianza para ropa de calidad</p>
+            </div>
+            <div class="footer-section">
+                <h3>Contacto</h3>
+                <p>Email: info@stylestore.com</p>
+                <p>Teléfono: +1 234 567 890</p>
+            </div>
+            <div class="footer-section">
+                <h3>Síguenos</h3>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 StyleStore. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
